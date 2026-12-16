@@ -1,11 +1,11 @@
 services:
   - type: web
-    name: lazergram-auth
-    runtime: docker
-    plan: free
-    healthCheckPath: /
+    name: lazergram-api
+    runtime: python
+    buildCommand: ""
+    startCommand: "python backend/server.py"
     envVars:
       - key: LAZER_BOT_TOKEN
         sync: false
-      - key: LAZER_AUTH_PORT
-        value: 8890
+      - key: PYTHON_VERSION
+        value: 3.11.9

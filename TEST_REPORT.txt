@@ -1,0 +1,9 @@
+Automated checks run before packaging:
+- Python syntax compilation: PASS
+- HTTP health endpoint: PASS
+- OTP verify success and one-time use: PASS
+- User registration and duplicate username rejection: PASS
+- Add contact and list contacts: PASS
+- Send message and retrieve dialog history: PASS
+- ZIP archive integrity and required-file presence: checked after packaging
+Android/Kotlin integration build: NOT RUN (this archive is not a complete Android project and does not include Gradle build files).
