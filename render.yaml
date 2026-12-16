@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: lazergram-auth
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: LAZER_BOT_TOKEN
+        sync: false
+      - key: LAZER_AUTH_PORT
+        value: 8890
